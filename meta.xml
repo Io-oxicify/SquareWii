@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+	<name>SquareWii</name>
+	<version>v0.0.3</version>
+	<release_date>20260621000000</release_date>
+	<coder>Io Oxic</coder>
+	<short_description>Screensaver</short_description>
+	<long_description>a Fairly simple screensaver, HOME/START to exit, 2/Z to poweroff.
+</long_description>
+</app>
